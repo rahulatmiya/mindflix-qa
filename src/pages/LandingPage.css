@@ -208,6 +208,14 @@
   margin: 0 auto;
 }
 
+.section-header.dark .section-title {
+  color: #fff;
+}
+
+.section-header.dark .section-subtitle {
+  color: #94a3b8;
+}
+
 /* Social Proof Section */
 .social-proof-section {
   padding: 4rem 2rem;

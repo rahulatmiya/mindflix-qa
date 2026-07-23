@@ -327,10 +327,10 @@ const LandingPage = () => {
         <div className="ai-glow-2"></div>
 
         <div className="section-header dark" style={{ position: 'relative', zIndex: 10 }}>
-          <h2 className="section-title">One AI Platform.<br/>Five Powerful QA Agents.</h2>
+          <h2 className="section-title">One AI Platform.<br/>Many Powerful QA Agents.</h2>
           <p className="section-subtitle">A suite of intelligent agents designed to handle your entire QA lifecycle.</p>
           <div className="feature-stats" style={{ display: 'flex', justifyContent: 'center', gap: '3rem', marginTop: '2rem' }}>
-            <div><strong style={{ color: '#fff', fontSize: '1.75rem' }}>500,000+</strong><br/><span style={{ color: '#94a3b8', fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '1px' }}>Test Cases Generated</span></div>
+            <div><strong style={{ color: '#fff', fontSize: '1.75rem' }}>500K+</strong><br/><span style={{ color: '#94a3b8', fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '1px' }}>Test Cases Generated</span></div>
             <div><strong style={{ color: '#fff', fontSize: '1.75rem' }}>80%</strong><br/><span style={{ color: '#94a3b8', fontSize: '0.9rem', textTransform: 'uppercase', letterSpacing: '1px' }}>Less Manual Testing</span></div>
           </div>
         </div>
