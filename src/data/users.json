@@ -1,0 +1,50 @@
+{
+  "FreeClient": {
+    "password": "pass1",
+    "name": "Free Client",
+    "role": "Free Plan",
+    "features": ["requirement-analyzer"]
+  },
+  "ProClient": {
+    "password": "pass2",
+    "name": "Pro Client",
+    "role": "Pro Plan",
+    "features": ["requirement-analyzer", "bug-intelligence", "release-readiness"]
+  },
+  "EnterpriseClient": {
+    "password": "pass3",
+    "name": "Enterprise Client",
+    "role": "Enterprise Plan",
+    "features": [
+      "requirement-analyzer", 
+      "bug-intelligence", 
+      "release-readiness", 
+      "api-studio", 
+      "automation-studio", 
+      "test-data", 
+      "copilot-chat", 
+      "risk-analyzer", 
+      "reporting-hub", 
+      "test-case-generator", 
+      "blog-studio"
+    ]
+  },
+  "Rahultest01": {
+    "password": "passwordpassword1",
+    "name": "Rahul Admin",
+    "role": "Super Admin",
+    "features": [
+      "requirement-analyzer", 
+      "bug-intelligence", 
+      "release-readiness", 
+      "api-studio", 
+      "automation-studio", 
+      "test-data", 
+      "copilot-chat", 
+      "risk-analyzer", 
+      "reporting-hub", 
+      "test-case-generator", 
+      "blog-studio"
+    ]
+  }
+}
