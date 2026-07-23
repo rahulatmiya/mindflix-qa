@@ -67,7 +67,7 @@ Return ONLY the raw executable code. Do not include markdown blocks (like \`\`\`
                 className="form-control" 
                 rows="6" 
                 placeholder="Step 1: Go to /login
-Step 2: Enter email user@testmind.ai
+Step 2: Enter email user@mindflix.ai
 Step 3: Enter password
 Step 4: Click Login
 Expected: User redirected to /dashboard"

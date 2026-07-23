@@ -11,7 +11,7 @@ const Home = () => {
         
         <div className="container hero-container animate-fade-in">
           <h1 className="hero-title">
-            Deliver Stable, Release-Ready Software with <span className="text-gradient">TestMind</span>
+            Deliver Stable, Release-Ready Software with <span className="text-gradient">MindFlix-QA</span>
           </h1>
           <p className="hero-subtitle delay-100">
             A software QA company dedicated to helping teams deliver flawless products. We offer comprehensive manual, automated, and AI-powered testing services.
@@ -26,7 +26,7 @@ const Home = () => {
       {/* Features Section */}
       <section className="features container">
         <div className="section-header">
-          <h2>Why Choose <span className="text-gradient">TestMind</span>?</h2>
+          <h2>Why Choose <span className="text-gradient">MindFlix-QA</span>?</h2>
           <p>We combine decades of domain expertise with modern testing methodologies to deliver unmatched quality assurance.</p>
         </div>
         
