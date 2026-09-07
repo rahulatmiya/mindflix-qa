@@ -1,9 +1,7 @@
 import mammoth from 'mammoth';
 import * as pdfjsLib from 'pdfjs-dist';
-import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.mjs?url';
-
-// Use Vite's asset import to load the worker locally
-pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+// Use unpkg to ensure it perfectly matches the npm package version and file extension
+pdfjsLib.GlobalWorkerOptions.workerSrc = `https://unpkg.com/pdfjs-dist@${pdfjsLib.version}/build/pdf.worker.min.mjs`;
 
 export const convertImageToBase64 = (file) => {
   return new Promise((resolve, reject) => {
@@ -54,7 +52,11 @@ export const extractTextFromFile = async (file) => {
       reader.onload = async (e) => {
         try {
           const typedarray = new Uint8Array(e.target.result);
-          const pdf = await pdfjsLib.getDocument({ data: typedarray }).promise;
+          const pdf = await pdfjsLib.getDocument({ 
+            data: typedarray,
+            isEvalSupported: false,
+            useSystemFonts: true
+          }).promise;
           let fullText = '';
           for (let i = 1; i <= pdf.numPages; i++) {
             const page = await pdf.getPage(i);

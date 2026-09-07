@@ -3,7 +3,7 @@ import { createContext, useState, useContext } from 'react';
 const AIContext = createContext();
 
 export const AIProvider = ({ children }) => {
-  const [activeModel, setActiveModel] = useState('groq'); // 'groq' or 'gemini'
+  const [activeModel, setActiveModel] = useState('groq'); // strictly 'groq'
 
   return (
     <AIContext.Provider value={{ activeModel, setActiveModel }}>
